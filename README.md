@@ -15,12 +15,52 @@
 
 ## About Me
 
-I'm **Abdul Wasay**, a frontend developer from **Karachi, Pakistan**, focused on clean interfaces, responsive websites and engaging web applications. I enjoy building with **React.js, Next.js, JavaScript and Tailwind CSS**, and turning design ideas into accessible, user-friendly experiences.
+# Hi, I'm Abdul Wasay 👋
 
-- **What I build:** Responsive websites, React interfaces and practical web projects
-- **What I'm exploring:** Full-stack development, backend fundamentals and DevOps
-- **What matters to me:** Clean code, usability, performance and continuous learning
-- **Open to:** Junior frontend opportunities, internships and developer collaborations
+### Full Stack Web Developer | Cloud & DevOps Enthusiast
+
+I build modern web applications and work with cloud infrastructure, Linux servers, and deployment automation.
+
+## 🚀 Technical Skills
+
+**Frontend**
+- HTML, CSS, JavaScript
+- React.js, Next.js
+- Bootstrap, Tailwind CSS
+
+**Backend**
+- Node.js, Express.js
+- PHP, Laravel
+- REST APIs
+
+**Databases**
+- MySQL
+- MongoDB
+
+**Cloud & DevOps**
+- AWS EC2
+- Ubuntu Linux
+- Docker & Docker Compose
+- Nginx
+- GitHub Actions
+- CI/CD
+- Domain, DNS & SSL
+
+## 💻 Featured Projects
+
+- **Sanjalika Water Park:** https://sanjalika-water-park-five.vercel.app/
+- **ERP Pathway:** https://erp-pathway.vercel.app/
+- **Travel Agency Website:** Add your deployed repository and demo.
+- **VaxCare:** Add your repository and demo when ready.
+
+## 🌐 Connect With Me
+
+- LinkedIn: https://www.linkedin.com/in/abdulwasay-frontend/
+- GitHub: https://github.com/WasayWithCode
+
+Open to freelance projects, collaborations, and remote opportunities.
+
+**Build. Develop. Deploy.**
 
 ## Tech Stack
 
