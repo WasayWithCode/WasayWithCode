@@ -1,43 +1,239 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="375" viewBox="0 0 1200 375" role="img" aria-label="Abdul Wasay, frontend developer. Animated starfield and code editor.">
-<defs>
- <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#07101E"/><stop offset=".57" stop-color="#0A162B"/><stop offset="1" stop-color="#131D39"/></linearGradient>
- <radialGradient id="halo"><stop stop-color="#154681" stop-opacity=".38"/><stop offset="1" stop-color="#154681" stop-opacity="0"/></radialGradient>
- <linearGradient id="accent"><stop stop-color="#67E8F9"/><stop offset=".56" stop-color="#7DD3FC"/><stop offset="1" stop-color="#A5B4FC"/></linearGradient>
- <linearGradient id="edge"><stop stop-color="#164E63" stop-opacity="0"/><stop offset=".42" stop-color="#22D3EE"/><stop offset=".78" stop-color="#818CF8"/><stop offset="1" stop-color="#164E63" stop-opacity="0"/></linearGradient>
- <linearGradient id="highlight" x2="1" y2="1"><stop stop-color="#172B47"/><stop offset="1" stop-color="#0C1B30"/></linearGradient>
- <clipPath id="clip"><rect width="1200" height="375" rx="20"/></clipPath>
-</defs>
-<g clip-path="url(#clip)">
-<rect width="1200" height="375" rx="20" fill="url(#bg)"/>
-<circle cx="940" cy="170" r="310" fill="url(#halo)"/>
-<g opacity=".06" stroke="#88B9ED" stroke-width=".6"><path d="M0 94H1200M0 188H1200M0 282H1200M100 0V375M200 0V375M300 0V375M400 0V375M500 0V375M600 0V375M700 0V375M800 0V375M900 0V375M1000 0V375M1100 0V375"/></g>
-<circle cx="986" cy="182" r="112" stroke="#4971B4" stroke-opacity=".17" stroke-dasharray="6 13" fill="none" stroke-width="1"/><circle cx="986" cy="182" r="152" stroke="#4971B4" stroke-opacity=".12" stroke-dasharray="" fill="none" stroke-width="1"/><circle cx="986" cy="182" r="204" stroke="#4971B4" stroke-opacity=".085" stroke-dasharray="3 15" fill="none" stroke-width="1"/>
-<circle cx="110" cy="227" r="1.4" fill="#B9D8F6" opacity="0.22"><animate attributeName="opacity" values="0.22;0.51;0.22" dur="3.10s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="137" cy="110" r="1.1" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="3.49s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="443" cy="96" r="1.4" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="4.27s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="858" cy="335" r="1.1" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="5.44s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="474" cy="222" r="0.7" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="5.83s" begin="-4.9s" repeatCount="indefinite" /></circle><circle cx="125" cy="327" r="0.7" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="6.22s" begin="-5.6s" repeatCount="indefinite" /></circle><circle cx="790" cy="328" r="1.1" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="6.61s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="28" cy="307" r="1.1" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="7.00s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="956" cy="317" r="1.4" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="7.39s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="493" cy="20" r="1.1" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="3.10s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="246" cy="125" r="0.9" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="3.49s" begin="-3.5s" repeatCount="indefinite" /></circle><circle cx="611" cy="303" r="1.4" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="3.88s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="689" cy="79" r="0.7" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="5.83s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="1024" cy="41" r="1.1" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="6.22s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="344" cy="303" r="1.4" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="7.00s" begin="-3.5s" repeatCount="indefinite" /></circle><circle cx="376" cy="244" r="1.1" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="7.39s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="1135" cy="325" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="3.10s" begin="-5.6s" repeatCount="indefinite" /></circle><circle cx="892" cy="67" r="0.7" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="3.49s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="592" cy="308" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="3.88s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="610" cy="33" r="0.9" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="4.27s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="485" cy="114" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="5.05s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="19" cy="273" r="0.9" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="7.00s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="655" cy="108" r="0.9" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="7.39s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="542" cy="318" r="0.9" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="7.78s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="201" cy="139" r="1.4" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="3.10s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="728" cy="216" r="1.1" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="3.49s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="100" cy="190" r="0.9" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="3.88s" begin="-3.5s" repeatCount="indefinite" /></circle><circle cx="131" cy="65" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="4.27s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="308" cy="137" r="0.9" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="4.66s" begin="-4.9s" repeatCount="indefinite" /></circle><circle cx="84" cy="272" r="0.7" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="5.05s" begin="-5.6s" repeatCount="indefinite" /></circle><circle cx="226" cy="316" r="0.9" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="6.22s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="636" cy="105" r="0.7" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="6.61s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="1159" cy="89" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="7.00s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="545" cy="222" r="1.4" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="7.39s" begin="-3.5s" repeatCount="indefinite" /></circle><circle cx="961" cy="337" r="0.9" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="7.78s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="1168" cy="202" r="1.4" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="3.49s" begin="-5.6s" repeatCount="indefinite" /></circle><circle cx="823" cy="33" r="0.9" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="3.88s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="559" cy="137" r="1.4" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="4.27s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="660" cy="129" r="1.1" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="5.05s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="794" cy="50" r="0.7" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="5.44s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="856" cy="26" r="1.4" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="6.22s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="815" cy="36" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="7.00s" begin="-5.6s" repeatCount="indefinite" /></circle><circle cx="180" cy="205" r="1.1" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="7.39s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="386" cy="63" r="0.9" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="7.78s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="325" cy="337" r="0.7" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="3.10s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="306" cy="74" r="1.4" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="3.49s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="705" cy="242" r="0.9" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="3.88s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="445" cy="285" r="0.9" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="4.27s" begin="-3.5s" repeatCount="indefinite" /></circle><circle cx="325" cy="350" r="1.1" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="4.66s" begin="-4.2s" repeatCount="indefinite" /></circle><circle cx="328" cy="262" r="1.4" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="5.05s" begin="-4.9s" repeatCount="indefinite" /></circle><circle cx="444" cy="141" r="1.1" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="5.83s" begin="-0.0s" repeatCount="indefinite" /></circle><circle cx="213" cy="292" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="6.22s" begin="-0.7s" repeatCount="indefinite" /></circle><circle cx="842" cy="322" r="1.4" fill="#B9D8F6" opacity="0.55"><animate attributeName="opacity" values="0.55;0.84;0.55" dur="6.61s" begin="-1.4s" repeatCount="indefinite" /></circle><circle cx="63" cy="326" r="1.4" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="7.00s" begin="-2.1s" repeatCount="indefinite" /></circle><circle cx="716" cy="50" r="1.4" fill="#B9D8F6" opacity="0.16"><animate attributeName="opacity" values="0.16;0.45;0.16" dur="7.39s" begin="-2.8s" repeatCount="indefinite" /></circle><circle cx="328" cy="299" r="1.1" fill="#B9D8F6" opacity="0.44"><animate attributeName="opacity" values="0.44;0.73;0.44" dur="7.78s" begin="-3.5s" repeatCount="indefinite" /></circle><circle cx="266" cy="175" r="0.7" fill="#B9D8F6" opacity="0.3"><animate attributeName="opacity" values="0.30;0.59;0.30" dur="3.88s" begin="-5.6s" repeatCount="indefinite" /></circle>
-<g opacity=".75"><path d="M-145 65h69" stroke="url(#accent)" stroke-width="2" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;1350 240" dur="13s" repeatCount="indefinite"/></path>
-<path d="M-140 32h54" stroke="#A5B4FC" stroke-width="1.5" stroke-linecap="round"><animateTransform attributeName="transform" type="translate" values="0 0;1390 195" dur="19s" begin="-6s" repeatCount="indefinite"/></path></g>
-<rect x="72" y="64" width="206" height="31" rx="15.5" fill="#0C293A" stroke="#24647D"/>
-<circle cx="89" cy="79.5" r="4" fill="#34D399"><animate attributeName="opacity" values="1;.48;1" dur="2.6s" repeatCount="indefinite"/></circle>
-<text x="105" y="84" font-family="Arial,DejaVu Sans,sans-serif" letter-spacing="2" font-size="11" font-weight="bold" fill="#B7E9F7">FRONTEND DEVELOPER</text>
-<text x="70" y="163" font-family="Arial,DejaVu Sans,sans-serif" font-size="61" letter-spacing="-.9" font-weight="bold" fill="#F5F9FF">Abdul <tspan fill="url(#accent)">Wasay</tspan></text>
-<rect x="75" y="176" width="373" height="2.5" fill="url(#edge)" opacity=".93"/>
-<text x="75" y="210" font-family="Arial,DejaVu Sans,sans-serif" font-size="20" font-weight="bold" fill="#7DD3FC">React · Next.js · Modern Web</text>
-<text x="75" y="244" font-family="Arial,DejaVu Sans,sans-serif" font-size="16" fill="#C3CFDE">Crafting clean, responsive digital experiences.</text>
-<text x="75" y="281" font-family="Arial,DejaVu Sans,sans-serif" font-size="13" fill="#94A8C3">Building today  <tspan fill="#5EEAD4">•</tspan>  Learning DevOps &amp; Cloud</text>
-<rect x="75" y="306" width="161" height="31" rx="15" fill="#142B40" stroke="#234E60"/><text x="155.5" y="325" text-anchor="middle" font-size="12" font-family="Arial,DejaVu Sans,sans-serif" fill="#BFE8F5">Karachi, Pakistan</text>
-<rect x="706" y="63" width="430" height="262" rx="17" fill="#0B1526" stroke="#355172" stroke-width="1.5"/>
-<path d="M723 64H1119a16 16 0 0 1 16 16v29H707V80a16 16 0 0 1 16-16Z" fill="url(#highlight)"/>
-<circle cx="731" cy="86" r="5" fill="#FB7185"/><circle cx="748" cy="86" r="5" fill="#FBBF24"/><circle cx="765" cy="86" r="5" fill="#34D399"/>
-<text x="920" y="91" font-family="monospace" font-size="12" letter-spacing="1" fill="#94A9C8" text-anchor="middle">developer.ts</text>
-<rect x="735" y="126" width="372" height="26" rx="5" fill="#14253B"/>
-<g font-family="monospace" font-size="15">
- <text x="731" y="146" fill="#64748B">01</text><text x="776" y="146"><tspan fill="#C4B5FD">const</tspan> <tspan fill="#93C5FD">developer</tspan><tspan fill="#D8E8F8"> = &#123;</tspan></text>
- <text x="731" y="178" fill="#64748B">02</text><text x="796" y="178" fill="#8ED7FF">name: <tspan fill="#D9F99D">'Abdul Wasay'</tspan><tspan fill="#E2E8F0">,</tspan></text>
- <text x="731" y="210" fill="#64748B">03</text><text x="796" y="210" fill="#8ED7FF">stack: <tspan fill="#D9F99D">['React', 'Next.js']</tspan><tspan fill="#E2E8F0">,</tspan></text>
- <text x="731" y="242" fill="#64748B">04</text><text x="796" y="242" fill="#8ED7FF">learning: <tspan fill="#D9F99D">['MERN', 'DevOps']</tspan></text>
- <text x="731" y="274" fill="#64748B">05</text><text x="777" y="274" fill="#E2E8F0">&#125;;</text>
- <text x="731" y="302" fill="#64748B">06</text><text x="777" y="302" fill="#5EEAD4">// keep building</text>
-</g>
-<rect x="969" y="289" width="8" height="16" rx="1" fill="#38BDF8"><animate attributeName="opacity" values="1;1;0;0;1" dur="1.15s" repeatCount="indefinite" /></rect>
-<rect y="373" width="1200" height="2" fill="url(#edge)"/>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-label="Abdul Wasay — Freelance Full Stack Web Developer, Cloud and Deployment Services. Animated hero with a live code editor.">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#050B18"/>
+      <stop offset=".52" stop-color="#081528"/>
+      <stop offset="1" stop-color="#0C1E3B"/>
+    </linearGradient>
+    <radialGradient id="glowBlue">
+      <stop stop-color="#1D4ED8" stop-opacity=".38"/>
+      <stop offset="1" stop-color="#1D4ED8" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowCyan">
+      <stop stop-color="#0EA5E9" stop-opacity=".22"/>
+      <stop offset="1" stop-color="#0EA5E9" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#67E8F9"/>
+      <stop offset=".55" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#A5B4FC"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#0EA5E9" stop-opacity="0"/>
+      <stop offset=".3" stop-color="#22D3EE"/>
+      <stop offset=".65" stop-color="#60A5FA"/>
+      <stop offset="1" stop-color="#818CF8" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="titleGrad" gradientUnits="userSpaceOnUse" x1="0" y1="0" x2="260" y2="0" spreadMethod="reflect">
+      <stop stop-color="#F2F8FF"/>
+      <stop offset=".35" stop-color="#7DD3FC"/>
+      <stop offset=".5" stop-color="#FFFFFF"/>
+      <stop offset=".68" stop-color="#A5B4FC"/>
+      <stop offset="1" stop-color="#F2F8FF"/>
+      <animateTransform attributeName="gradientTransform" type="translate" from="0 0" to="260 0" dur="6s" repeatCount="indefinite"/>
+    </linearGradient>
+    <linearGradient id="titleBase" x1="0" y1="0" x2="1" y2="0">
+      <stop stop-color="#6EC5EC"/>
+      <stop offset="1" stop-color="#90B2F2"/>
+    </linearGradient>
+    <linearGradient id="editorBg" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#0C1D36"/>
+      <stop offset="1" stop-color="#071120"/>
+    </linearGradient>
+    <linearGradient id="editorHead" x1="0" y1="0" x2="0" y2="1">
+      <stop stop-color="#132B4B"/>
+      <stop offset="1" stop-color="#0D2039"/>
+    </linearGradient>
+    <pattern id="dots" width="26" height="26" patternUnits="userSpaceOnUse">
+      <circle cx="1.5" cy="1.5" r="1.2" fill="#7FB3E8" opacity=".16"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="470" rx="24"/></clipPath>
+    <clipPath id="titleClip">
+      <rect x="72" y="212" width="0" height="38">
+        <animate attributeName="width" values="0;0;428;428;0" keyTimes="0;.05;.34;.92;1" dur="10s" repeatCount="indefinite"/>
+      </rect>
+    </clipPath>
+  </defs>
+
+  <g clip-path="url(#frame)">
+    <!-- background -->
+    <rect width="1200" height="470" fill="url(#bg)"/>
+    <circle cx="930" cy="215" r="370" fill="url(#glowBlue)"/>
+    <circle cx="1085" cy="80" r="230" fill="url(#glowCyan)"/>
+    <circle cx="60" cy="440" r="270" fill="url(#glowBlue)" opacity=".35"/>
+    <rect width="1200" height="470" fill="url(#dots)"/>
+    <g opacity=".4" stroke="#3B6CA8" stroke-width="1.4" stroke-linecap="round">
+      <path d="M34 16v12M28 22h12"/>
+      <path d="M1160 440v12M1154 446h12"/>
+    </g>
+
+    <!-- ambient rings -->
+    <g transform="translate(898 228)" fill="none">
+      <circle r="252" stroke="url(#line)" stroke-opacity=".22" stroke-width="1.2" stroke-dasharray="2 13">
+        <animateTransform attributeName="transform" type="rotate" from="0" to="360" dur="90s" repeatCount="indefinite"/>
+      </circle>
+      <circle r="300" stroke="#3B6CA8" stroke-opacity=".13" stroke-width="1" stroke-dasharray="6 18">
+        <animateTransform attributeName="transform" type="rotate" from="360" to="0" dur="120s" repeatCount="indefinite"/>
+      </circle>
+    </g>
+
+    <!-- floating particles -->
+    <g fill="#BFDBFE">
+      <circle cx="618" cy="112" r="1.5" opacity=".35"><animate attributeName="opacity" values=".2;.7;.2" dur="4.2s" repeatCount="indefinite"/></circle>
+      <circle cx="602" cy="326" r="1.2" opacity=".4"><animate attributeName="opacity" values=".15;.65;.15" dur="5.6s" begin="-1.8s" repeatCount="indefinite"/></circle>
+      <circle cx="1148" cy="188" r="1.4" opacity=".4"><animate attributeName="opacity" values=".2;.75;.2" dur="3.8s" begin="-.7s" repeatCount="indefinite"/></circle>
+      <circle cx="1156" cy="352" r="1.1" opacity=".4"><animate attributeName="opacity" values=".15;.6;.15" dur="5.1s" begin="-2.6s" repeatCount="indefinite"/></circle>
+      <circle cx="560" cy="418" r="1.3" opacity=".35"><animate attributeName="opacity" values=".2;.65;.2" dur="4.7s" begin="-3.2s" repeatCount="indefinite"/></circle>
+      <circle cx="704" cy="22" r="1" opacity=".4"><animate attributeName="opacity" values=".2;.7;.2" dur="3.4s" begin="-1.1s" repeatCount="indefinite"/></circle>
+      <circle cx="1174" cy="112" r="1" opacity=".3"><animate attributeName="opacity" values=".15;.55;.15" dur="6.2s" begin="-4.4s" repeatCount="indefinite"/></circle>
+      <circle cx="640" cy="238" r="1" opacity=".3"><animate attributeName="opacity" values=".15;.6;.15" dur="4.9s" begin="-2.2s" repeatCount="indefinite"/></circle>
+    </g>
+    <g opacity=".5">
+      <path d="M-140 82h64" stroke="url(#accent)" stroke-width="2" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="translate" values="0 0;1360 230" dur="15s" repeatCount="indefinite"/>
+      </path>
+      <path d="M-120 356h46" stroke="#818CF8" stroke-width="1.4" stroke-linecap="round">
+        <animateTransform attributeName="transform" type="translate" values="0 0;1350 -190" dur="21s" begin="-8s" repeatCount="indefinite"/>
+      </path>
+    </g>
+    <text x="588" y="82" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="19" fill="#3E6FA8" opacity=".32">&lt;/&gt;</text>
+
+    <!-- ================= LEFT: identity ================= -->
+    <g>
+      <!-- location / status pill -->
+      <rect x="76" y="54" width="308" height="32" rx="16" fill="#0C2239" fill-opacity=".9" stroke="#26506F"/>
+      <circle cx="95" cy="70" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;.45;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <circle cx="95" cy="70" r="4" fill="none" stroke="#34D399" stroke-width="1.4">
+        <animate attributeName="r" values="4;9.5" dur="2.6s" repeatCount="indefinite"/>
+        <animate attributeName="opacity" values=".7;0" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="110" y="74.5" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11" font-weight="700" letter-spacing="1.55" fill="#B8E3F5">KARACHI, PAKISTAN · FREELANCE</text>
+
+      <!-- name -->
+      <text x="74" y="170" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="66" font-weight="800" letter-spacing="-1.8" fill="#F4F8FF">Abdul <tspan fill="url(#accent)">Wasay</tspan></text>
+
+      <!-- animated title: always-readable base + shimmering reveal + caret -->
+      <text x="76" y="242" font-family="'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="30" font-weight="700" letter-spacing=".4" textLength="414" lengthAdjust="spacing" fill="url(#titleBase)">Full Stack Web Developer</text>
+      <g clip-path="url(#titleClip)">
+        <text x="76" y="242" font-family="'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="30" font-weight="700" letter-spacing=".4" textLength="414" lengthAdjust="spacing" fill="url(#titleGrad)">Full Stack Web Developer</text>
+      </g>
+      <rect x="501" y="214" width="3.5" height="34" rx="1.75" fill="#67E8F9">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.1s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- subtitle -->
+      <g transform="translate(74 264) scale(1.06)" fill="none" stroke="#38BDF8" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M18 10h-1.26A8 8 0 1 0 9 20h9a5 5 0 0 0 0-10z"/>
+      </g>
+      <text x="110" y="282" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="21" font-weight="600" letter-spacing=".3" fill="#A6CEEE">Cloud &amp; Deployment Services</text>
+
+      <!-- description -->
+      <text x="76" y="316" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#A3B8D4">Building full-stack web applications with clean interfaces</text>
+      <text x="76" y="338" font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="14.5" fill="#A3B8D4">and deploying them on reliable cloud infrastructure.</text>
+
+      <!-- stack chips -->
+      <g font-family="'Segoe UI','Inter','Helvetica Neue',Arial,sans-serif" font-size="11.5" font-weight="600" fill="#BFD7EF" text-anchor="middle">
+        <rect x="76" y="358" width="58" height="30" rx="15" fill="#0E213C" stroke="#24486F"/>
+        <text x="105" y="377.5">React</text>
+        <rect x="142" y="358" width="70" height="30" rx="15" fill="#0E213C" stroke="#24486F"/>
+        <text x="177" y="377.5">Node.js</text>
+        <rect x="220" y="358" width="70" height="30" rx="15" fill="#0E213C" stroke="#24486F"/>
+        <text x="255" y="377.5">Laravel</text>
+        <rect x="298" y="358" width="72" height="30" rx="15" fill="#0E213C" stroke="#24486F"/>
+        <text x="334" y="377.5">AWS EC2</text>
+        <rect x="378" y="358" width="64" height="30" rx="15" fill="#0E213C" stroke="#24486F"/>
+        <text x="410" y="377.5">Docker</text>
+        <rect x="450" y="358" width="58" height="30" rx="15" fill="#0E213C" stroke="#24486F"/>
+        <text x="479" y="377.5">Nginx</text>
+      </g>
+    </g>
+
+    <!-- ================= RIGHT: code editor ================= -->
+    <g>
+      <!-- drop shadow + card -->
+      <rect x="672" y="65" width="468" height="344" rx="18" fill="#02060F" opacity=".55"/>
+      <rect x="664" y="56" width="468" height="344" rx="18" fill="url(#editorBg)" stroke="#2A4C76" stroke-width="1.4"/>
+      <path d="M682 56H1114A18 18 0 0 1 1132 74V102H664V74A18 18 0 0 1 682 56Z" fill="url(#editorHead)"/>
+      <path d="M664 102H1132" stroke="#1E3B60"/>
+
+      <!-- window controls -->
+      <circle cx="688" cy="79" r="5" fill="#FB7185"/>
+      <circle cx="706" cy="79" r="5" fill="#FBBF24"/>
+      <circle cx="724" cy="79" r="5" fill="#34D399"/>
+
+      <!-- tab -->
+      <rect x="826" y="66" width="172" height="26" rx="7" fill="#091729" stroke="#1D3A5E"/>
+      <text x="912" y="83" text-anchor="middle" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12" fill="#8FA9C9">abdul-wasay.config.js</text>
+      <text x="1112" y="83" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="10.5" fill="#527295">UTF-8</text>
+
+      <!-- active-line highlight -->
+      <g opacity=".75">
+        <rect x="678" y="116" width="440" height="24" rx="6" fill="#1A3A63" opacity=".6"/>
+        <rect x="678" y="116" width="3" height="24" rx="1.5" fill="#38BDF8"/>
+        <animateTransform attributeName="transform" type="translate" values="0 0;0 26;0 52;0 78;0 104;0 130;0 156;0 182" keyTimes="0;.14;.28;.42;.56;.7;.84;1" dur="9s" calcMode="discrete" repeatCount="indefinite"/>
+      </g>
+
+      <!-- line numbers -->
+      <g font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="12.5" fill="#45618A" text-anchor="end">
+        <text x="696" y="134">01</text>
+        <text x="696" y="160">02</text>
+        <text x="696" y="186">03</text>
+        <text x="696" y="212">04</text>
+        <text x="696" y="238">05</text>
+        <text x="696" y="264">06</text>
+        <text x="696" y="290">07</text>
+        <text x="696" y="316">08</text>
+      </g>
+
+      <!-- code -->
+      <g font-family="'Cascadia Code','JetBrains Mono',Consolas,'Courier New',monospace" font-size="13.5" xml:space="preserve">
+        <text x="712" y="134"><tspan fill="#C4B5FD">const</tspan><tspan fill="#93C5FD"> developer</tspan><tspan fill="#9FB4CF"> = {</tspan></text>
+        <text x="712" y="160"><tspan fill="#7DD3FC">  name</tspan><tspan fill="#7C93B3">: </tspan><tspan fill="#A7E8C3">"Abdul Wasay"</tspan><tspan fill="#7C93B3">,</tspan></text>
+        <text x="712" y="186"><tspan fill="#7DD3FC">  role</tspan><tspan fill="#7C93B3">: </tspan><tspan fill="#A7E8C3">"Full Stack Developer"</tspan><tspan fill="#7C93B3">,</tspan></text>
+        <text x="712" y="212"><tspan fill="#7DD3FC">  services</tspan><tspan fill="#7C93B3">: [</tspan><tspan fill="#A7E8C3">"Cloud"</tspan><tspan fill="#7C93B3">, </tspan><tspan fill="#A7E8C3">"Deployment"</tspan><tspan fill="#7C93B3">],</tspan></text>
+        <text x="712" y="238"><tspan fill="#7DD3FC">  stack</tspan><tspan fill="#7C93B3">: [</tspan><tspan fill="#A7E8C3">"React"</tspan><tspan fill="#7C93B3">, </tspan><tspan fill="#A7E8C3">"Node.js"</tspan><tspan fill="#7C93B3">, </tspan><tspan fill="#A7E8C3">"Laravel"</tspan><tspan fill="#7C93B3">],</tspan></text>
+        <text x="712" y="264"><tspan fill="#7DD3FC">  cloud</tspan><tspan fill="#7C93B3">: [</tspan><tspan fill="#A7E8C3">"AWS EC2"</tspan><tspan fill="#7C93B3">, </tspan><tspan fill="#A7E8C3">"Docker"</tspan><tspan fill="#7C93B3">, </tspan><tspan fill="#A7E8C3">"Nginx"</tspan><tspan fill="#7C93B3">],</tspan></text>
+        <text x="712" y="290"><tspan fill="#7DD3FC">  pipeline</tspan><tspan fill="#7C93B3">: </tspan><tspan fill="#A7E8C3">"GitHub Actions → CI/CD"</tspan><tspan fill="#7C93B3">,</tspan></text>
+        <text x="712" y="316"><tspan fill="#9FB4CF">};</tspan></text>
+      </g>
+      <!-- editor caret -->
+      <rect x="736" y="304" width="2" height="17" fill="#67E8F9">
+        <animate attributeName="opacity" values="1;1;0;0;1" keyTimes="0;.45;.5;.95;1" dur="1.05s" begin="-.4s" repeatCount="indefinite"/>
+      </rect>
+
+      <!-- footer bar -->
+      <path d="M664 342H1132" stroke="#1D3859"/>
+      <circle cx="688" cy="372" r="4" fill="#34D399">
+        <animate attributeName="opacity" values="1;.45;1" dur="2.4s" repeatCount="indefinite"/>
+      </circle>
+      <text x="700" y="376" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#8FD9C0">production · online</text>
+      <text x="1112" y="376" text-anchor="end" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#7E9BBF">main → deploy</text>
+    </g>
+
+    <!-- floating chips -->
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 -4;0 0" dur="5.2s" repeatCount="indefinite"/>
+      <rect x="632" y="24" width="158" height="32" rx="16" fill="#0B1D36" stroke="#2A5178"/>
+      <circle cx="648" cy="40" r="3.5" fill="#38BDF8">
+        <animate attributeName="opacity" values="1;.4;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="660" y="44.5" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#BFE0F5">CI/CD pipeline</text>
+    </g>
+    <g>
+      <animateTransform attributeName="transform" type="translate" values="0 0;0 4;0 0" dur="6.4s" begin="-2s" repeatCount="indefinite"/>
+      <rect x="1002" y="416" width="144" height="32" rx="16" fill="#0B1D36" stroke="#2A5178"/>
+      <circle cx="1018" cy="432" r="3.5" fill="#34D399"/>
+      <text x="1030" y="436.5" font-family="'Cascadia Code','JetBrains Mono',Consolas,monospace" font-size="11.5" fill="#BFE0F5">Docker · Nginx</text>
+    </g>
+
+    <!-- bottom beam -->
+    <rect x="40" y="464" width="1120" height="2" fill="url(#line)" opacity=".8"/>
+    <circle r="3.2" cy="465" fill="#67E8F9">
+      <animate attributeName="cx" values="120;1080" dur="10s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0;1;1;0" dur="10s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+  <rect x=".75" y=".75" width="1198.5" height="468.5" rx="23.25" fill="none" stroke="#23466F" stroke-opacity=".7" stroke-width="1.5"/>
 </svg>
